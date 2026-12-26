@@ -1,0 +1,25 @@
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #677178;
+}
+
+.task-form button {
+    background-color: #5c1e1f;
+    color: #fff;
+    padding: 10px 15px;
+    border: 0;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

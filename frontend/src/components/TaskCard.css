@@ -1,0 +1,22 @@
+.task-card {
+    background-color: #efeada;
+    border: 1px solid #677178;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+}
+
+.task-card input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #677178;
+}
+
+.task-card button {
+    background-color: #5c1e1f;
+    padding: 8px 12px;
+    color: #fff;
+    border: 0;
+}
